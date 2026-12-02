@@ -1,0 +1,36 @@
+# Each entry is selectable in /untags gui.
+# permission is checked when a player selects a tag.
+tags:
+  default:
+    display: "<gray>Default"
+    prefix: "<gray>[Player] "
+    permission: "unlimitednametags.tag.default"
+  knight:
+    display: "<white>Knight"
+    prefix: "<white>[Knight] "
+    permission: "unlimitednametags.tag.knight"
+  champion:
+    display: "<green>Champion"
+    prefix: "<green>[Champion] "
+    permission: "unlimitednametags.tag.champion"
+  legendary:
+    display: "<light_purple>Legendary"
+    prefix: "<light_purple>[Legendary] "
+    permission: "unlimitednametags.tag.legendary"
+  spider:
+    display: "<dark_red>Spider"
+    prefix: "<dark_red>[Spider] "
+    permission: "unlimitednametags.tag.spider"
+  kingdom:
+    display: "<gold><bold>Kingdom</bold>"
+    prefix: "<gold><bold>[Kingdom] </bold>"
+    permission: "unlimitednametags.tag.kingdom"
+
+# LuckPerms primary-group -> tag id. Players' manual GUI choice takes priority.
+rank-mapping:
+  default: default
+  knight: knight
+  champion: champion
+  legendary: legendary
+  spider: spider
+  kingdom: kingdom

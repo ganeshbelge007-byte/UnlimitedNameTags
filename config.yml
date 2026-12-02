@@ -1,0 +1,9 @@
+settings:
+  auto-detect-luckperms-group: true
+  refresh-interval-ticks: 40
+  gui-title: "<gold><bold>Nametag Selector</bold></gold>"
+  gui-size: 27
+  no-permission-message: "<red>You do not have permission to use that nametag."
+  selected-message: "<green>Your nametag has been updated!"
+  prefix-max-length: 64
+  use-placeholderapi: true

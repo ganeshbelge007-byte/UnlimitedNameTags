@@ -1,0 +1,19 @@
+name: UnlimitedNameTags
+version: 2.0.4
+main: com.kingdomog.unlimitednametags.UnlimitedNameTags
+api-version: '26.3'
+author: Kingdom OG
+description: Premium configurable rank nametags with GUI and YAML storage.
+softdepend: [LuckPerms, PlaceholderAPI]
+commands:
+  untags:
+    description: UnlimitedNameTags main command
+    usage: /untags <gui|set|clear|reload|list>
+    aliases: [unlimitednametags, nametags]
+permissions:
+  unlimitednametags.admin:
+    description: Manage all nametags
+    default: op
+  unlimitednametags.use:
+    description: Open the nametag selector
+    default: true

@@ -1,0 +1,8 @@
+prefix: "<gold>[UNTags]</gold> "
+player-not-found: "<red>Player not found."
+unknown-tag: "<red>Unknown tag ID. Use /untags list."
+admin-only: "<red>You do not have permission."
+usage: "<yellow>Usage: /untags gui | set <player> <tagId> | clear <player> | list | reload"
+reloaded: "<green>Configuration reloaded."
+cleared: "<green>Manual nametag cleared for <white><player></white>."
+set: "<green>Nametag <white><tag></white> set for <white><player></white>."
